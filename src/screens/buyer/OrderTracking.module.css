@@ -1,0 +1,118 @@
+.headRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5625rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.summary {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.9375rem 1.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.summaryMeta {
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.arriving {
+  font-size: 0.9rem;
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.timeline {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.125rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.step {
+  display: flex;
+  gap: 0.875rem;
+}
+
+.markCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dot {
+  width: 1.875rem;
+  height: 1.875rem;
+  flex: none;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--border-stronger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.dotDone {
+  background: var(--color-sage);
+  border-color: var(--color-sage);
+}
+
+.dotCurrent {
+  background: var(--color-clay);
+  border-color: var(--color-clay);
+  color: #fff;
+}
+
+.line {
+  width: 3px;
+  flex: 1;
+  min-height: 1.625rem;
+  background: var(--border-medium);
+  border-radius: 2px;
+}
+
+.lineDone {
+  background: var(--color-sage);
+}
+
+.stepBody {
+  padding-bottom: 1.25rem;
+}
+
+.stepTitle {
+  font-size: 0.97rem;
+  font-weight: 800;
+  color: var(--color-ink-faint);
+}
+
+.stepTitleDone {
+  color: var(--color-ink);
+}
+
+.stepSub {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--color-ink-soft);
+}

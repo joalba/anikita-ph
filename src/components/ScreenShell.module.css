@@ -1,0 +1,36 @@
+.shell {
+  min-height: 100dvh;
+  width: 100%;
+  max-width: var(--app-max-width);
+  margin: 0 auto;
+  background: var(--color-paper);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--border-subtle);
+}
+
+@media (min-width: 540px) {
+  .shell {
+    min-height: 100dvh;
+  }
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.padded {
+  padding: calc(env(safe-area-inset-top) + 1.25rem) 1.375rem calc(env(safe-area-inset-bottom) + 1.5rem);
+}
+
+.center {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

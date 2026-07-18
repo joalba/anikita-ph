@@ -1,0 +1,74 @@
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5625rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.balanceCard {
+  background: var(--color-ink);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.375rem;
+  color: var(--color-paper);
+}
+
+.balanceLabel {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.balanceAmount {
+  font-family: var(--font-display);
+  font-size: 2.625rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.balanceNote {
+  font-size: 0.84rem;
+  opacity: 0.75;
+  margin-top: 0.25rem;
+}
+
+.ledger {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9375rem 1.125rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.what {
+  font-size: 0.97rem;
+  font-weight: 700;
+}
+
+.meta {
+  font-size: 0.8125rem;
+  color: var(--color-ink-soft);
+}
+
+.amt {
+  font-size: 1.03rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.in {
+  color: var(--color-green);
+}
+
+.out {
+  color: var(--color-clay-dark);
+}

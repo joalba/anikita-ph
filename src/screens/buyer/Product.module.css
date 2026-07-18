@@ -1,0 +1,97 @@
+.hero {
+  height: 11.25rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+}
+
+.heroIcon {
+  font-size: 2.5rem;
+}
+
+.heroLabel {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: var(--color-ink-soft);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.price {
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: var(--color-clay-dark);
+}
+
+.farmerCard {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.9375rem 1.125rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8125rem;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  width: 100%;
+}
+
+.farmerAvatar {
+  width: 2.875rem;
+  height: 2.875rem;
+  flex: none;
+  border-radius: 999px;
+  background: var(--color-sage);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.farmerBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.farmerName {
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.farmerMeta {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.arrow {
+  color: var(--color-clay-dark);
+  font-weight: 800;
+}
+
+.badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.spacer {
+  flex: 1;
+}

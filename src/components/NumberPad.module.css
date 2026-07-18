@@ -1,0 +1,21 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.625rem;
+}
+
+.key {
+  min-height: 3.625rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-medium);
+  background: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.key:active {
+  background: var(--color-paper);
+}

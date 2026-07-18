@@ -1,0 +1,13 @@
+.back {
+  align-self: flex-start;
+  border: none;
+  background: none;
+  color: var(--color-clay-dark);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.625rem 0.25rem;
+  margin: -0.5rem 0 0 -0.25rem;
+  font-family: var(--font-body);
+  min-height: 2.75rem;
+}

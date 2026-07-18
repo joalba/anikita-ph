@@ -1,0 +1,87 @@
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.125rem;
+  min-height: 0;
+  padding: 1rem 0 0.5rem;
+}
+
+.logo {
+  width: 11.6rem;
+  display: block;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  line-height: 1.22;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.sub {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--color-ink-soft);
+}
+
+.label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-clay-dark);
+}
+
+.roleBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-height: 4.5rem;
+  padding: 0.875rem 1.125rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-stronger);
+  background: #fff;
+  color: var(--color-ink);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  flex: none;
+  margin-bottom: 0.75rem;
+}
+
+.roleBtn:last-child {
+  margin-bottom: 1rem;
+}
+
+.primary {
+  border-color: var(--color-clay);
+  background: var(--color-clay);
+  color: #fff;
+}
+
+.emoji {
+  font-size: 1.625rem;
+}
+
+.title {
+  display: block;
+  font-size: 1.1875rem;
+  font-weight: 800;
+}
+
+.roleSub {
+  display: block;
+  font-size: 0.84rem;
+  opacity: 0.9;
+}
+
+.primary .roleSub {
+  color: rgba(255,255,255,0.9);
+}
+
+.roleBtn:not(.primary) .roleSub {
+  color: var(--color-ink-soft);
+}

@@ -1,0 +1,159 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.greeting {
+  font-size: 0.875rem;
+  color: var(--color-ink-soft);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 1.5625rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.earnings {
+  text-align: left;
+  border: none;
+  background: var(--color-clay);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.375rem;
+  cursor: pointer;
+  color: #fff;
+  font-family: var(--font-body);
+  width: 100%;
+}
+
+.earningsLabel {
+  font-size: 0.9rem;
+  font-weight: 700;
+  opacity: 0.92;
+}
+
+.earningsAmount {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.earningsCta {
+  display: inline-block;
+  margin-top: 0.625rem;
+  background: rgba(255,255,255,.18);
+  border-radius: var(--radius-pill);
+  padding: 0.4375rem 0.875rem;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.listCta {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-height: 4.375rem;
+  border-radius: var(--radius-md);
+  border: 2px dashed var(--color-clay-dark);
+  background: #fff;
+  cursor: pointer;
+  padding: 0.875rem 1.125rem;
+  text-align: left;
+  font-family: var(--font-body);
+  width: 100%;
+}
+
+.listIcon {
+  font-size: 1.625rem;
+}
+
+.listTitle {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: var(--color-clay-dark);
+}
+
+.listSub {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.rateCard {
+  display: flex;
+  align-items: center;
+  gap: 0.8125rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+  padding: 0.875rem 1.125rem;
+  text-align: left;
+  font-family: var(--font-body);
+  width: 100%;
+}
+
+.rateStar {
+  font-size: 1.5rem;
+  color: var(--color-amber);
+}
+
+.rateBody {
+  flex: 1;
+}
+
+.rateTitle {
+  display: block;
+  font-size: 0.97rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.rateSub {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--color-ink-soft);
+}
+
+.rateArrow {
+  color: var(--color-clay-dark);
+  font-weight: 800;
+}
+
+.listingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.listingName {
+  font-size: 1.0625rem;
+  font-weight: 800;
+}
+
+.listingPrice {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: var(--color-clay-dark);
+}
+
+.listingNote {
+  font-size: 0.875rem;
+  color: var(--color-ink-soft);
+}
+
+.listingBadges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}

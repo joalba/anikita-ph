@@ -1,0 +1,36 @@
+.nav {
+  display: flex;
+  border-top: 1px solid var(--border);
+  background: var(--color-card);
+  padding-bottom: env(safe-area-inset-bottom);
+  flex: none;
+}
+
+.item {
+  flex: 1;
+  min-height: 4rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  font-family: var(--font-body);
+  color: var(--color-ink-faint);
+  text-decoration: none;
+}
+
+.icon {
+  font-size: 1.3125rem;
+}
+
+.label {
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.active {
+  color: var(--color-clay-dark);
+}

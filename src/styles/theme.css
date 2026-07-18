@@ -1,0 +1,109 @@
+:root {
+  /* Surfaces */
+  --color-canvas: #EFE9DE;      /* outer page background */
+  --color-paper: #F7F3EC;       /* app screen background */
+  --color-card: #FFFFFF;        /* card background */
+  --color-note: #F1EBDF;        /* reassurance note background */
+  --color-selected: #FDF6EF;    /* selected row background */
+
+  /* Text */
+  --color-ink: #2E2A26;         /* charcoal — primary text */
+  --color-ink-soft: #5C5449;    /* secondary text */
+  --color-ink-faint: #8A8074;   /* tertiary / placeholder text */
+
+  /* Brand */
+  --color-clay: #C1592B;        /* primary action */
+  --color-clay-dark: #9C4420;   /* links, accent labels */
+  --color-clay-hover: #C1592B;
+
+  /* Status */
+  --color-sage: #C7D3BE;        /* verified / positive */
+  --color-amber: #E0A23D;       /* pending / attention */
+  --color-green: #3D6B35;       /* positive ledger amounts */
+  --color-disabled: #C9BFB2;
+
+  /* Borders */
+  --border-subtle: rgba(46,42,38,.08);
+  --border: rgba(46,42,38,.12);
+  --border-medium: rgba(46,42,38,.15);
+  --border-strong: rgba(46,42,38,.2);
+  --border-stronger: rgba(46,42,38,.25);
+
+  /* Tints (produce placeholders) */
+  --tint-tomato: #E8D5C4;
+  --tint-onion: #E3D9E8;
+  --tint-squash: #EFE0C2;
+  --tint-map: #DDE3D6;
+  --tint-map-2: #EAEEE5;
+
+  /* Payment brand chips */
+  --color-gcash: #0A6CFF;
+  --color-maya: #00A550;
+  --color-bank: #5C5449;
+
+  /* Type */
+  --font-body: 'Public Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bitter', Georgia, serif;
+
+  /* Layout */
+  --app-max-width: 480px;
+  --radius-lg: 18px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* Touch targets — accessibility floor per brand: mostly-older, non-tech-savvy farmer users.
+     In rem so targets grow along with the large-text setting, not just the label inside them. */
+  --tap-min: 3.5rem;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, p, ul, figure {
+  margin: 0;
+}
+
+button, input {
+  font-family: inherit;
+}
+
+a {
+  color: var(--color-clay-dark);
+}
+a:hover {
+  color: var(--color-clay);
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Large-text accessibility mode: real user-facing setting, not a design-canvas zoom hack.
+   Scales the root type size so every rem-based measurement grows together. */
+:root[data-text-size="large"] {
+  font-size: 118%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,32 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: var(--radius-pill);
+  padding: 0.3125rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.positive {
+  background: var(--color-sage);
+  color: var(--color-ink);
+}
+
+.attention {
+  background: var(--color-amber);
+  color: var(--color-ink);
+}
+
+.neutral {
+  background: var(--color-paper);
+  border: 1px solid var(--border-medium);
+  color: var(--color-ink-soft);
+}
+
+.accent {
+  background: var(--color-note);
+  color: var(--color-clay-dark);
+  font-weight: 800;
+}
